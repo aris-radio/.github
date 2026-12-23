@@ -67,7 +67,7 @@ In this order. Each line is worth more than all the ones below it.
 
 1. **Two nodes on real radio**, one day, with the measurements published. Everything else is waiting for this.
 2. Whatever makes somebody's first message fail.
-3. Firmware for boards that people already own (ESP32-S3 or nRF52 with an SX1262).
+3. Firmware for boards that people already own (ESP32-S3 or nRF52 with an SX1262). The driver of the radio is done; the chips are missing.
 4. First prototypes of the family, measured and corrected.
 5. FSK50 on a chip of another maker, in the radio slot: the next step towards a radio of our own.
 6. Executable conformance tests, without which nothing can be certified.
