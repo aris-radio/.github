@@ -11,6 +11,20 @@ If there is no way through, somebody passing by carries it. Everything is encryp
   <a href="https://github.com/aris-radio/hardware"><b>See the boards</b></a>
 </p>
 
+## What ARIS Radio is
+
+An open standard, and what is needed to use it: protocol, firmware, boards, programs and a book. It is for short messages, with a few numbers or some text, between devices that have no Internet or cannot
+depend on it: sensors in the field, gates and pumps, alarms, orders to a group of machines.
+
+| | |
+|---|---|
+| **Who can use it** | Anybody, also to earn money. Nothing to sign and nothing to pay |
+| **Who can manufacture** | Anybody, from the specification or from our boards, respecting [their licences](https://aris-radio.github.io/documentation/inside/manufacturers.html). The legal declarations of the product are the maker's |
+| **What is sold** | Today, nothing. Finished boards, when they have been built and measured. Never the protocol, a subscription or your data |
+| **Who looks after it** | This project. The *ARIS Alliance* that would do it is not a legal entity yet |
+
+[The long answer](https://aris-radio.github.io/documentation/about.html)
+
 ## Where do you come from?
 
 | | |
