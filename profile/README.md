@@ -1,19 +1,51 @@
-# ARIS Radio
+<p align="center"><a href="https://aris-radio.github.io/arisr-live/"><img src="https://raw.githubusercontent.com/aris-radio/.github/main/brand/banner.svg" alt="ARIS Radio. One open language for every device." width="100%"></a></p>
 
-Messages between devices over LoRa, without Internet, operators or gateways. Nodes find each other, forward for each other and
-encrypt what they say. Everything is open: protocol, firmware, board and tools.
+**Devices of different makers should be able to talk to each other. Without the cloud, without coverage, without asking anybody for permission.**
 
-**[arisr-live](https://github.com/aris-radio/arisr-live)**: the network running in a web page, chunk by chunk, and the board in 3D.
+ARIS is an open standard for that. Each device finds its neighbours and forwards for the others, so a message crosses a valley by jumping from one to the next.
+If there is no way through, somebody passing by carries it. Everything is encrypted, and everything is open: protocol, firmware, boards and tools.
 
-| Repository | What it is |
+<p align="center">
+  <a href="https://aris-radio.github.io/arisr-live/"><b>▶ Try the network in your browser</b></a> &nbsp;·&nbsp;
+  <a href="https://aris-radio.github.io/documentation/"><b>Read the book</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/aris-radio/hardware"><b>See the boards</b></a>
+</p>
+
+## Where do you come from?
+
+| | |
 |---|---|
-| [documentation](https://github.com/aris-radio/documentation) | Specification of the protocol, architecture, security. Start here |
-| [lib-protoarisr-c](https://github.com/aris-radio/lib-protoarisr-c) | The protocol in C, with its simulator |
-| [firmware-core](https://github.com/aris-radio/firmware-core) | What the firmware of every module shares |
-| [firmware-stm32f4xx](https://github.com/aris-radio/firmware-stm32f4xx) | Firmware for the STM32F411 module |
-| [firmware-stm32f1xx](https://github.com/aris-radio/firmware-stm32f1xx) | Firmware for the STM32F103 prototype |
-| [hardware-stm32f4xx](https://github.com/aris-radio/hardware-stm32f4xx) | The module in KiCad |
-| [lib-arisr-c](https://github.com/aris-radio/lib-arisr-c) | Use a module from a computer or another microcontroller, in C or Python |
+| **I have never touched a radio** | [Start here](https://aris-radio.github.io/documentation/): from zero to your first message, and you can begin without buying anything |
+| **I make things** | A sensor in [Home Assistant](https://aris-radio.github.io/documentation/build/bridge.html) with one command. [Python, C and Arduino](https://github.com/aris-radio/lib-arisr-c) |
+| **I am an engineer** | [The specification](https://aris-radio.github.io/documentation/inside/protocol.html), [the network in C](https://github.com/aris-radio/lib-protoarisr-c), [how to add another radio](https://aris-radio.github.io/documentation/inside/radios.html) |
+| **I teach** | The Edu board and a [simulator](https://aris-radio.github.io/arisr-live/) that shows each message byte by byte |
+| **I manufacture** | [What you can change, and how to be compatible](https://aris-radio.github.io/documentation/inside/manufacturers.html). No fees, no permission |
 
-**State.** The protocol and firmware pass their tests, in simulation and emulation. The board is designed and has not been built.
-Nobody has measured the system on real radio yet: if you have two boards with an SX1276, that is the most valuable help.
+## The boards
+
+| | |
+|---|---|
+| <a href="https://github.com/aris-radio/hardware/tree/main/boards/nano"><img src="https://raw.githubusercontent.com/aris-radio/hardware/main/docs/images/nano.png" alt="ARIS Nano" width="100%"></a><br><b>Nano</b><br>Goes inside your product. 23 × 54.5 mm | <a href="https://github.com/aris-radio/hardware/tree/main/boards/mini"><img src="https://raw.githubusercontent.com/aris-radio/hardware/main/docs/images/mini.png" alt="ARIS Mini" width="100%"></a><br><b>Mini</b><br>Runs from a battery and charges it. 66 × 36 mm |
+| <a href="https://github.com/aris-radio/hardware/tree/main/boards/classic"><img src="https://raw.githubusercontent.com/aris-radio/hardware/main/docs/images/classic.png" alt="ARIS Classic" width="100%"></a><br><b>Classic</b><br>Every pin, and a slot for a second radio. 76 × 50 mm | <a href="https://github.com/aris-radio/hardware/tree/main/boards/edu"><img src="https://raw.githubusercontent.com/aris-radio/hardware/main/docs/images/edu.png" alt="ARIS Edu" width="100%"></a><br><b>Edu</b><br>To learn: big button, lights, sensor. The size of a bank card |
+
+One firmware for all four. Designed and checked by the tools, **not manufactured yet**: they will be on sale when they have been built and measured.
+
+## What it does
+
+* **A network that organises itself.** No gateway, no server, no central point that fails.
+* **Messages that arrive.** Acknowledged, repeated and, if there is no radio path, carried by a courier.
+* **Security as standard.** AES-128-GCM, protection against replays, and keys that change by radio.
+* **One language.** *ARIS Data*: a temperature is a temperature, whoever made the thermometer.
+* **More than one radio.** LoRa to go far. Open FSK, without LoRa, to go fast. Yours, if you write its driver.
+
+## What is true today
+
+| | |
+|---|---|
+| Protocol, network and firmware | Tested in simulation, and the real binaries in emulated boards |
+| On real radio | **Not measured yet.** If you have two boards with an SX1276, [this is the most valuable help](https://github.com/aris-radio/documentation/blob/main/FIRST-RADIO.md) |
+| Boards | Designed. Never built, not certified |
+
+ARIS was founded in 2022, to solve one problem: [telling the same thing to a whole swarm of drones at once](https://github.com/aris-radio/documentation/tree/main/legacy).
+
+<sub>[Contribute](https://github.com/aris-radio/.github/blob/main/CONTRIBUTING.md) · [Report a vulnerability](https://github.com/aris-radio/.github/blob/main/SECURITY.md) · Code GPL-2.0-or-later, boards CERN-OHL-S-2.0, book CC BY 4.0</sub>
