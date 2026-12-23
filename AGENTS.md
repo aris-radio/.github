@@ -13,7 +13,8 @@ Founded in 2022 from a need of Oroneta, a drone swarm project: one piece of info
 ## Rules that are not broken
 
 1. **Never say more than what was tested.** No range, power, certification or user that nobody has measured or met. "Tested in an emulator" is
-   not "works". The state table of the documentation is the truth: change it in the same commit that changes the facts.
+   not "works". The page `src/status.md` of the documentation is the truth: change it in the same commit that changes the facts. **Only there** is it said what is missing: the other texts describe ARIS as a
+   whole, with what is coming, without "not yet" or "not done", and link to that page where somebody could spend money.
 2. **Never publish secrets or personal data.** No keys, tokens, addresses, phone numbers.
 3. **Do not add attributions to AI tools** in commits, pull requests or files. The owner asked for it. If somebody asks, or a form does, how the work was
    made, answer the truth.

@@ -20,8 +20,8 @@ depend on it: sensors in the field, gates and pumps, alarms, orders to a group o
 |---|---|
 | **Who can use it** | Anybody, also to earn money. Nothing to sign and nothing to pay |
 | **Who can manufacture** | Anybody, from the specification or from our boards, respecting [their licences](https://aris-radio.github.io/documentation/inside/manufacturers.html). The legal declarations of the product are the maker's |
-| **What is sold** | Today, nothing. Finished boards, when they have been built and measured. Never the protocol, a subscription or your data |
-| **Who looks after it** | This project. The *ARIS Alliance* that would do it is not a legal entity yet |
+| **What is sold** | Finished boards of the family, Nano, Mini, Classic and Edu, once built and measured: [what is available now](https://aris-radio.github.io/documentation/status.html). Never the protocol, a subscription or your data |
+| **Who looks after it** | The ARIS Alliance, with a mark for the products of other makers that pass its tests |
 
 [The long answer](https://aris-radio.github.io/documentation/about.html)
 
@@ -42,7 +42,7 @@ depend on it: sensors in the field, gates and pumps, alarms, orders to a group o
 | <a href="https://github.com/aris-radio/hardware/tree/main/boards/nano"><img src="https://raw.githubusercontent.com/aris-radio/hardware/main/docs/images/nano.png" alt="ARIS Nano" width="100%"></a><br><b>Nano</b><br>Goes inside your product. 23 × 54.5 mm | <a href="https://github.com/aris-radio/hardware/tree/main/boards/mini"><img src="https://raw.githubusercontent.com/aris-radio/hardware/main/docs/images/mini.png" alt="ARIS Mini" width="100%"></a><br><b>Mini</b><br>Runs from a battery and charges it. 66 × 36 mm |
 | <a href="https://github.com/aris-radio/hardware/tree/main/boards/classic"><img src="https://raw.githubusercontent.com/aris-radio/hardware/main/docs/images/classic.png" alt="ARIS Classic" width="100%"></a><br><b>Classic</b><br>Every pin, and a slot for a second radio. 76 × 50 mm | <a href="https://github.com/aris-radio/hardware/tree/main/boards/edu"><img src="https://raw.githubusercontent.com/aris-radio/hardware/main/docs/images/edu.png" alt="ARIS Edu" width="100%"></a><br><b>Edu</b><br>To learn: big button, lights, sensor. The size of a bank card |
 
-One firmware for all four. Designed and checked by the tools, **not manufactured yet**: they will be on sale when they have been built and measured.
+One firmware for all four, and the designs are open. [State of each one](https://aris-radio.github.io/documentation/status.html).
 
 ## What it does
 
@@ -52,13 +52,9 @@ One firmware for all four. Designed and checked by the tools, **not manufactured
 * **One language.** *ARIS Data*: a temperature is a temperature, whoever made the thermometer.
 * **More than one radio.** LoRa to go far. Open FSK, without LoRa, to go fast. Yours, if you write its driver.
 
-## What is true today
+## Come and measure
 
-| | |
-|---|---|
-| Protocol, network and firmware | Tested in simulation, and the real binaries in emulated boards |
-| On real radio | **Not measured yet.** If you have two boards with an SX1276, [this is the most valuable help](https://github.com/aris-radio/documentation/blob/main/FIRST-RADIO.md) |
-| Boards | Designed. Never built, not certified |
+If you have two boards with an SX1276, [a morning in the field](https://github.com/aris-radio/documentation/blob/main/FIRST-RADIO.md) is the most valuable help. [How far along each part is](https://aris-radio.github.io/documentation/status.html).
 
 ARIS was founded in 2022, to solve one problem: [telling the same thing to a whole swarm of drones at once](https://github.com/aris-radio/documentation/tree/main/legacy).
 
