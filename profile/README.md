@@ -33,7 +33,7 @@ depend on it: sensors in the field, gates and pumps, alarms, orders to a group o
 | **I make things** | A sensor in [Home Assistant](https://aris-radio.github.io/documentation/build/bridge.html) with one command. [Python, C and Arduino](https://github.com/aris-radio/lib-arisr-c) |
 | **I am an engineer** | [The specification](https://aris-radio.github.io/documentation/inside/protocol.html), [the network in C](https://github.com/aris-radio/lib-protoarisr-c), [how to add another radio](https://aris-radio.github.io/documentation/inside/radios.html) |
 | **I teach** | The Edu board and a [simulator](https://aris-radio.github.io/arisr-live/) that shows each message byte by byte |
-| **I manufacture** | [What you can change, and how to be compatible](https://aris-radio.github.io/documentation/inside/manufacturers.html). No fees, no permission |
+| **I manufacture** | [What you can change, and how to be compatible](https://aris-radio.github.io/documentation/inside/manufacturers.html). No fees, no permission. For the logo of the Alliance: [Compliance](https://aris-radio.github.io/documentation/inside/compliance.html) |
 
 ## The boards
 
