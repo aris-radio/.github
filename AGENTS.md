@@ -31,7 +31,7 @@ Clone everything in one folder: the repositories look for each other as neighbou
 
 | Repository | What it holds | Test it with |
 |---|---|---|
-| [`documentation`](https://github.com/aris-radio/documentation) | The book, with the specification. **The protocol is what it says there** | `mdbook build`, `python3 tools/check-links.py`, `node test-vectors/verify.mjs` |
+| [`documentation`](https://github.com/aris-radio/documentation) | The book, with the specification. **The protocol is what it says there** | `mdbook build`, `python3 tools/check-links.py`, `node test-vectors/verify.mjs`. The examiner in `conformance/`: `make -C ../lib-protoarisr-c/test conformance` |
 | [`lib-protoarisr-c`](https://github.com/aris-radio/lib-protoarisr-c) | Protocol, network, simulator | `make -j6 test` |
 | [`firmware-core`](https://github.com/aris-radio/firmware-core) | Application, radio driver, host interface, emulator | `make test`, `emulation/run.sh f411 <elf>` |
 | [`firmware-stm32f4xx`](https://github.com/aris-radio/firmware-stm32f4xx), [`firmware-stm32f1xx`](https://github.com/aris-radio/firmware-stm32f1xx), [`firmware-nrf52`](https://github.com/aris-radio/firmware-nrf52), [`firmware-esp32`](https://github.com/aris-radio/firmware-esp32) | Chip files and build | `./BUILD.sh docker` |
@@ -47,7 +47,7 @@ Dependencies: `lib-protoarisr-c` → `firmware-core` → `firmware-stm32*`, `fir
 
 ## How a change is made
 
-**In the protocol.** Specification first; then `lib-protoarisr-c` with a test that fails without the change; test vector if bytes change; firmware;
+**In the protocol.** Specification first; then `lib-protoarisr-c` with a test that fails without the change; test vector if bytes change, and a rule in the conformance examination if it is a *must*; firmware;
 drivers; `npm run wasm` in `arisr-live`; the page of the book. Old devices must go on working: use the reserved fields, never change the meaning of one.
 
 **In the host interface.** `firmware-core/include/arisr_host.h` is the list. Add numbers, never reuse them. Both drivers and both tests at once.
@@ -71,7 +71,7 @@ In this order. Each line is worth more than all the ones below it.
 3. Firmware for boards that people already own (with an ESP32-S3 or an nRF52, and an SX1262). The RAK4631 and the Heltec V3 are done, in emulators: their ports are the examples.
 4. First prototypes of the family, measured and corrected.
 5. FSK50 on a chip of another maker, in the radio slot: the next step towards a radio of our own.
-6. Executable conformance tests, without which nothing can be certified.
+6. The parts that the conformance examination leaves out: change of key, repeaters, couriers and expiry of routes. And examining a device through real radio.
 7. Low power, channel plans, update by radio: they need point 1 first.
 
 ## When you arrive
