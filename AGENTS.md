@@ -34,7 +34,7 @@ Clone everything in one folder: the repositories look for each other as neighbou
 | [`documentation`](https://github.com/aris-radio/documentation) | The book, with the specification. **The protocol is what it says there** | `mdbook build`, `python3 tools/check-links.py`, `node test-vectors/verify.mjs` |
 | [`lib-protoarisr-c`](https://github.com/aris-radio/lib-protoarisr-c) | Protocol, network, simulator | `make -j6 test` |
 | [`firmware-core`](https://github.com/aris-radio/firmware-core) | Application, radio driver, host interface, emulator | `make test`, `emulation/run.sh f411 <elf>` |
-| [`firmware-stm32f4xx`](https://github.com/aris-radio/firmware-stm32f4xx), [`firmware-stm32f1xx`](https://github.com/aris-radio/firmware-stm32f1xx) | Chip files and build | `./BUILD.sh docker` |
+| [`firmware-stm32f4xx`](https://github.com/aris-radio/firmware-stm32f4xx), [`firmware-stm32f1xx`](https://github.com/aris-radio/firmware-stm32f1xx), [`firmware-nrf52`](https://github.com/aris-radio/firmware-nrf52) | Chip files and build | `./BUILD.sh docker` |
 | [`lib-arisr-c`](https://github.com/aris-radio/lib-arisr-c) | Drivers in C and Python, command line, MQTT bridge | `make test` |
 | [`hardware`](https://github.com/aris-radio/hardware) | The family: Nano, Mini, Classic, Edu | its README: ERC, DRC, parity |
 | [`hardware-stm32f4xx`](https://github.com/aris-radio/hardware-stm32f4xx) | Reference design with the radio integrated | `tools/build.sh` |
@@ -42,7 +42,7 @@ Clone everything in one folder: the repositories look for each other as neighbou
 | [`.github`](https://github.com/aris-radio/.github) | Profile, brand, this file | Look at it |
 | `strategy` (private) | Vision, business, prices, certification, risks, road map | Only with the owner's permission does something leave it |
 
-Dependencies: `lib-protoarisr-c` → `firmware-core` → `firmware-stm32*`; `lib-protoarisr-c` → `arisr-live` (as `arisr.wasm`);
+Dependencies: `lib-protoarisr-c` → `firmware-core` → `firmware-stm32*`, `firmware-nrf52`; `lib-protoarisr-c` → `arisr-live` (as `arisr.wasm`);
 `firmware-core/emulation` uses `lib-arisr-c`. The CI of each one takes the default branch of the others, so **publish in that order**.
 
 ## How a change is made
@@ -59,7 +59,7 @@ Boards carry the logo and only the text that avoids an accident.
 
 **In the book.** Level 1 must be understood by somebody who never opened a terminal. Every command shown has been run.
 
-**A version.** Same number in both `.version` files, both images through the emulator, tag `vX.Y.Z` in both firmware repositories. The workflow
+**A version.** Same number in the three `.version` files, the images through the emulator, tag `vX.Y.Z` in the three firmware repositories. The workflow
 publishes a *pre-release* with the binaries. Stable versions begin when it has been measured on real radio.
 
 ## What is worth doing
@@ -68,7 +68,7 @@ In this order. Each line is worth more than all the ones below it.
 
 1. **Two nodes on real radio**, one day, with the measurements published. Everything else is waiting for this.
 2. Whatever makes somebody's first message fail.
-3. Firmware for boards that people already own (ESP32-S3 or nRF52 with an SX1262). The driver of the radio is done; the chips are missing.
+3. Firmware for boards that people already own (an ESP32-S3 or another nRF52 with an SX1262). The RAK4631 is done, in an emulator: its port is the example.
 4. First prototypes of the family, measured and corrected.
 5. FSK50 on a chip of another maker, in the radio slot: the next step towards a radio of our own.
 6. Executable conformance tests, without which nothing can be certified.
